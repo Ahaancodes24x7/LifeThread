@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+# account database and the dev encryption key: never commit
+backend/data/
+
+.vercel/
+.env*

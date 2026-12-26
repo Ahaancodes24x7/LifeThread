@@ -1,0 +1,37 @@
+{
+  "feed_version": "illustrative-2026-12",
+  "source": "illustrative",
+  "source_note": "Plain-language descriptions of common kinds of term life cover. This is not SBI Life's product feed. In a pilot this file is replaced by SBI Life's published product list, with plan names, features and eligibility exactly as SBI Life states them.",
+  "insurer_url": "https://www.sbilife.co.in/",
+  "options": [
+    {
+      "id": "level_term",
+      "name": "Level term cover",
+      "plain": "A fixed amount is paid to the people you name if you die during the term. The cover stays the same every year.",
+      "good_to_know": ["There is no payout if you outlive the term.", "Usually the lowest premium for a given amount of cover."],
+      "ask": ["What cover amount and term can I choose?", "Does the premium stay the same for the whole term?"]
+    },
+    {
+      "id": "reducing_cover",
+      "name": "Cover that reduces over time",
+      "plain": "The amount of cover goes down over the years, roughly in step with a loan being repaid.",
+      "good_to_know": ["Matches a loan balance more than family support.", "Cover left near the end of the term can be small."],
+      "ask": ["How fast does the cover reduce?", "Can it be linked to my loan's repayment schedule?"]
+    },
+    {
+      "id": "increasing_cover",
+      "name": "Cover that increases over time",
+      "plain": "The amount of cover rises by a set rate each year, or can be raised at life events such as marriage or a child.",
+      "good_to_know": ["Useful if you expect new people to rely on you.", "Premiums are usually higher than level cover."],
+      "ask": ["By how much does the cover increase, and when?", "Can I raise it at a life event without new medical checks?"]
+    },
+    {
+      "id": "premium_back",
+      "name": "Term cover with premiums returned",
+      "plain": "If you outlive the term, the premiums you paid are returned as the plan describes.",
+      "good_to_know": ["This is a choice about cost, not about how much is protected.", "Premiums are higher than plain term cover for the same amount."],
+      "ask": ["Exactly what is returned at the end, and when?", "How does the premium compare with plain term cover?"]
+    }
+  ],
+  "riders_note": "Add-ons such as accidental death benefit, critical illness or waiver of premium vary by plan. Ask SBI Life which are available and what they cost."
+}

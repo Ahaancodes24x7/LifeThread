@@ -1,0 +1,9 @@
+# never upload local accounts, the local encryption key, or build leftovers
+backend/data/
+**/node_modules/
+frontend/dist/
+**/__pycache__/
+.pytest_cache/
+*.db
+*.db-*
+.env*

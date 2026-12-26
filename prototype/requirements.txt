@@ -1,0 +1,7 @@
+# Installed by Vercel for api/index.py. Local development uses backend/requirements.txt (adds uvicorn, tests, Whisper).
+fastapi==0.115.0
+pydantic>=2.8,<3
+cryptography>=42
+argon2-cffi>=23
+webauthn==2.*
+anthropic>=1.2

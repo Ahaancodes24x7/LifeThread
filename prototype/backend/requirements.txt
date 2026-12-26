@@ -1,0 +1,11 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic>=2.8,<3
+cryptography>=42
+argon2-cffi>=23
+webauthn==2.*
+pytest>=8
+httpx>=0.27
+# Phase 2 (both optional: the app works without them)
+anthropic>=1.2
+faster-whisper>=1.1
